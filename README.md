@@ -1,0 +1,1 @@
+Inspects git branches tracked via env vars for tmux pane sessions, caps scan output by MAX_LINES, and emits Prometheus gauge metrics.
