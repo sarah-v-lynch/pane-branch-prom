@@ -1,0 +1,9 @@
+.DS_Store
+.mypy_cache/
+.vscode/
+*.local
+*.swo
+out/
+target/
+Thumbs.db
+tmp/
